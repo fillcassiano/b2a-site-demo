@@ -173,7 +173,7 @@ footer p { font-size: 12px; }
   .chat { min-height: 520px; }
 }
 
-@media (max-width: 480px) {
+.plans-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px} .plan-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px} .plan-card h3{margin:0;font-family:Georgia,serif;font-size:24px} .plan-price{margin:0;font-size:18px;font-weight:800} .plan-price span{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase} .plan-card ul{margin:8px 0 0;padding-left:18px;color:#465a68;line-height:1.6} .plans-cta{margin-top:28px;text-align:center} .nav .button{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px} @media (max-width: 900px){.plans-grid{grid-template-columns:repeat(2,1fr)}} @media (max-width: 480px){.plans-grid{grid-template-columns:1fr}} @media (max-width: 480px) {
   .brand-name { display: none; }
   .hero h1 { font-size: 44px; }
   .hero-actions { flex-direction: column; }
@@ -185,3 +185,4 @@ footer p { font-size: 12px; }
   .steps h3 { margin-top: 36px; }
   footer { align-items: start; flex-direction: column; justify-content: center; gap: 12px; }
 }
+
