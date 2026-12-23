@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="B2A Agentes de IA - automação comercial, atendimento e operações para pequenos e médios negócios.">
+  <title>B2A | Agentes de IA para negócios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="B2A página inicial">
+      <span class="brand-mark">B2A</span>
+      <span class="brand-name">Agentes de IA</span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#produtos">Produtos</a>
+      <a href="#setores">Setores</a>
+      <a href="#como-funciona">Como funciona</a>
+      <button class="nav-cta" type="button" data-scroll-demo>Ver demonstração</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Inteligência artificial aplicada aos negócios</p>
+        <h1>Funcionários digitais para sua operação.</h1>
+        <p class="hero-copy">Atenda, venda, agende e recupere clientes 24 horas por dia. Tecnologia configurada para o seu negócio, sem complexidade.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" type="button" data-scroll-demo>Testar um agente</button>
+          <a class="button button-secondary" href="#produtos">Conhecer soluções</a>
+        </div>
+        <dl class="hero-metrics">
+          <div><dt>24h</dt><dd>atendimento</dd></div>
+          <div><dt>20</dt><dd>setores preparados</dd></div>
+          <div><dt>10</dt><dd>produtos modulares</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-panel" aria-label="Resumo da demonstração">
+        <div class="panel-head">
+          <span class="status-dot"></span>
+          <span>Agente B2A Conectado</span>
+          <span class="panel-mode">DEMO</span>
+        </div>
+        <div class="conversation-preview">
+          <p class="message customer">Posso agendar para quarta-feira?</p>
+          <p class="message agent">Claro! Tenho horários às 14h, 16h30 e 18h. Qual prefere?</p>
+          <p class="message customer">16h30</p>
+          <p class="message agent">Agendamento confirmado. Enviarei um lembrete antes do horário.</p>
+        </div>
+        <div class="panel-status">
+          <span>Agendamento concluído</span>
+          <strong>Conversão registrada</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="produtos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Portfólio modular</p>
+          <h2>Um agente para cada necessidade.</h2>
+        </div>
+        <p>Combine os produtos ou utilize soluções completas por setor.</p>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="section section-tinted" id="setores">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Especialização por operação</p>
+          <h2>Pronto para adaptar ao seu mercado.</h2>
+        </div>
+        <p>Escolha um setor para carregar uma configuração demonstrativa.</p>
+      </div>
+      <div class="sector-layout">
+        <div class="sector-list" id="sector-list" role="list"></div>
+        <article class="sector-detail" id="sector-detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Implementação</p>
+          <h2>Do diagnóstico à operação.</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><h3>Diagnóstico</h3><p>Entendemos processos, canais e objetivos.</p></li>
+        <li><span>02</span><h3>Configuração</h3><p>Personalizamos informações, regras e permissões.</p></li>
+        <li><span>03</span><h3>Integração</h3><p>Conectamos sistemas reais com segurança.</p></li>
+        <li><span>04</span><h3>Monitoramento</h3><p>Acompanhamos resultados e evoluímos o agente.</p></li>
+      </ol>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="demo-heading">
+        <p class="eyebrow">Laboratório B2A</p>
+        <h2>Teste o agente em modo demonstração.</h2>
+        <p>As respostas são locais e os dados não são enviados para serviços externos.</p>
+      </div>
+
+      <div class="demo-workbench">
+        <aside class="demo-config">
+          <label for="sector-select">Setor</label>
+          <select id="sector-select"></select>
+
+          <label for="tone-select">Tom de atendimento</label>
+          <select id="tone-select">
+            <option value="profissional">Profissional</option>
+            <option value="amigavel">Amigável</option>
+            <option value="direto">Direto</option>
+          </select>
+
+          <div class="config-actions">
+            <button class="button button-primary" id="reset-chat" type="button">Nova conversa</button>
+          </div>
+          <p class="demo-warning"><strong>Modo de demonstração.</strong> Não usa WhatsApp, IA externa, banco de dados ou credenciais.</p>
+        </aside>
+
+        <div class="chat">
+          <div class="chat-head">
+            <span class="status-dot"></span>
+            <div><strong id="chat-agent-name">B2A Connect</strong><small id="chat-agent-context">Assistente local</small></div>
+            <span class="panel-mode">DEMO</span>
+          </div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">Mensagem</label>
+            <input id="chat-input" autocomplete="off" placeholder="Digite uma mensagem..." maxlength="280">
+            <button type="submit" aria-label="Enviar mensagem">Enviar</button>
+          </form>
+        </div>
+
+        <aside class="demo-inspector">
+          <h3>Resumo da sessão</h3>
+          <dl>
+            <div><dt>Setor</dt><dd id="inspector-sector">Academias</dd></div>
+            <div><dt>Intenção</dt><dd id="inspector-intent">Aguardando</dd></div>
+            <div><dt>Ações</dt><dd id="inspector-actions">0</dd></div>
+            <div><dt>Estado</dt><dd>Simulado</dd></div>
+          </dl>
+          <div class="suggested-prompts" id="suggested-prompts"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">B2A</span><span class="brand-name">Agentes de IA</span></a>
+    <p>B2A — Inteligência artificial aplicada aos negócios.</p>
+  </footer>
+
+  <script src="agents.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
